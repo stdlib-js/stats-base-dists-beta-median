@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-01)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`688dcb7`](https://github.com/stdlib-js/stdlib/commit/688dcb7ea3df980f1960f29911526de91cd5ee2d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/median` [(#17037)](https://github.com/stdlib-js/stdlib/pull/17037) _(by Chirag Anand)_
 -   [`141692a`](https://github.com/stdlib-js/stdlib/commit/141692ab9d3a2009e0386684707206b5c7c2e2f2) - **feat:** add C implementation for `stats/base/dists/beta/median` [(#15387)](https://github.com/stdlib-js/stdlib/pull/15387) _(by Philipp Burckhardt, Karan Anand)_
 -   [`a9cfa23`](https://github.com/stdlib-js/stdlib/commit/a9cfa239b23fce770c9bb7a6f35ce073fc807020) - **test:** migrate `stats/base/dists/beta/median` to ULP-based assertions [(#14174)](https://github.com/stdlib-js/stdlib/pull/14174) _(by Athan Reines)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
@@ -38,9 +39,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Chirag Anand
 -   Karan Anand
 -   Philipp Burckhardt
 
